@@ -6,5 +6,11 @@
 - 실제로 어떤 것들을 써왔는지
   - prepare-commit-msg: 이슈 번호 넣기
   - pre-commit: 변경 파일 린트 수행
+  - post-commit: 커밋한 해시 복사
   - pre-push: 특정 브랜치 제외, 변경 파일 테스트 수행
+- 어떻게 공유하면 좋을지
+  - git template (http://git-template.readthedocs.io/en/latest/)
+    - 템플릿 리파지터리를 공유해야 함
+  - 프로젝트에 두고 심볼릭 링크로 공유
+
 

@@ -1,4 +1,4 @@
-- 깃훅이 뭔지
+- 깃훅이 뭔지 https://git-scm.com/book/ko/v1/Git%EB%A7%9E%EC%B6%A4-Git-%ED%9B%85
 - 어떻게 적용하면 되는지
   - pre-commit 파일 생성 & 실행권한
   - echo & exit 1
